@@ -21,7 +21,7 @@ A small Arduino project that reads a TCRT5000 infrared reflectance sensor and sw
 
 ## Wiring
 
-See [`wiring.png`](wiring.png) for the wiring diagram. The editable vector version is [`wiring.svg`](wiring.svg).
+See [`wiring.png`](wiring.png) for the wiring diagram. 
 
 | Component pin | Arduino Uno |
 |---|---|
