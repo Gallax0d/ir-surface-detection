@@ -21,7 +21,7 @@ A small Arduino project that reads a TCRT5000 infrared reflectance sensor and sw
 
 ## Wiring
 
-See [`wiring.png`](wiring.png) for the wiring diagram. 
+See [`wiring.png`](wiring.svg) for the wiring diagram. 
 
 | Component pin | Arduino Uno |
 |---|---|
@@ -60,7 +60,7 @@ The LED should switch reliably between the two conditions after calibration.
 ir-surface-detection/
 ├── ir_surface_detection.ino
 ├── README.md
-├── wiring.png
+├── wiring.svg
 
 ```
 
