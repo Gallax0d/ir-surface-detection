@@ -61,7 +61,7 @@ ir-surface-detection/
 ├── ir_surface_detection.ino
 ├── README.md
 ├── wiring.png
-└── wiring.svg
+
 ```
 
 ## Notes
